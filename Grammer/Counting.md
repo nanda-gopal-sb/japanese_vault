@@ -1,4 +1,4 @@
-
+1
 The Japanese language has LOTS of counters. Slight variations of the base counting, and sometimes completely different systems entirely. 
 https://en.wikipedia.org/wiki/Japanese_counter_word - Some good reading
 
@@ -384,3 +384,19 @@ Use for small, often round or unclassified objects.
 
 Note: いっこ, さんぼん, ろっぴき, etc. follow euphonic (sound) changes. See main text for details.
 
+
+
+
+
+
+
+
+せんせい こんにちは！ お元気ですか？
+
+七月に大学のりょこうがありますから、JLPTをうけません。 でも、私は今月に日本語 NAT-TESTをうけました。そして、ごうかくしました！ ちょっとむずかしかったです。でも、ちょうかいはよかったです。
+
+１２月にJLPT N4のテストをうけたいです。
+
+
+大学はいいです！今はやすみです。 
+あまりソメーシュさんといっしょにべんきょうしません。一人です。

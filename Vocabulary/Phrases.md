@@ -21,7 +21,8 @@
 21. えらいですね -> Thats admirable
 22. まだわかりません -> I dont know yet
 23. のってください -> Please take
-24. 
+24. これは、日 本語で何ですか？-> What is this in Japanese
+25. 
 
 
 
